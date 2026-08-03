@@ -1,7 +1,19 @@
+venv/
 __pycache__/
-.ipynb_checkpoints/
 *.pyc
-*.pth
-*.pt
 .env
 .DS_Store
+
+# Training artifacts
+runs/
+logs/
+checkpoints/
+
+# Dataset
+dataset/
+datasets/
+
+# Large models (remove this if uploading via Git LFS)
+*.pt
+*.pth
+*.ckpt
