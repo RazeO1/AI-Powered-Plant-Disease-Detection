@@ -14,6 +14,6 @@ dataset/
 datasets/
 
 # Large models (remove this if uploading via Git LFS)
-*.pt
+!.pt
 *.pth
 *.ckpt
